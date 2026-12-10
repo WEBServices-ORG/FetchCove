@@ -33,6 +33,6 @@
 
 [Report a problem](https://github.com/WEBServices-ORG/FetchCove/issues/new) with your macOS version, FetchCove build, yt-dlp version, and steps to reproduce it. Remove private URLs and credentials from anything you share.
 
-[Support FetchCove development](https://www.paypal.com/ncp/payment/VRVYW4BB3CH3L) if you’d like to contribute.
+[Sponsor on GitHub](https://github.com/sponsors/WEBServices-ORG) or [support FetchCove via PayPal](https://www.paypal.com/ncp/payment/VRVYW4BB3CH3L).
 
 FetchCove is free to download. The app source code is private. [Third-party notices](https://webservices-org.github.io/FetchCove/third-party-notices.txt) cover yt-dlp and the other tools it uses.

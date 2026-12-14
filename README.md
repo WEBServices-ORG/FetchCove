@@ -7,20 +7,20 @@
 <p align="center">Save video, audio, chapters, and subtitles in a native Mac app powered by yt-dlp.</p>
 
 <p align="center">
-  <strong><a href="https://github.com/WEBServices-ORG/FetchCove/releases/download/v0.9.911-rc.2/FetchCove-v0.9.911-rc.2-arm64.dmg">Download for Apple Silicon (DMG)</a></strong>
+  <strong><a href="https://github.com/WEBServices-ORG/FetchCove/releases/download/v0.9.912-rc.3/FetchCove-v0.9.912-rc.3-arm64.dmg">Download for Apple Silicon (DMG)</a></strong>
   &nbsp;·&nbsp;
-  <a href="https://github.com/WEBServices-ORG/FetchCove/releases/tag/v0.9.911-rc.2">Release notes</a>
+  <a href="https://github.com/WEBServices-ORG/FetchCove/releases/tag/v0.9.912-rc.3">Release notes</a>
   &nbsp;·&nbsp;
   <a href="https://webservices-org.github.io/FetchCove/">Website</a>
 </p>
 
-**Release candidate v0.9.911 RC 2 (build 19).** The app is signed with Developer ID and notarized by Apple. It targets macOS 14 or later on Apple Silicon. Runtime testing on macOS 14, spoken VoiceOver checks, and broader yt-dlp option testing are still in progress.
+**Release candidate v0.9.912 RC 3 (build 20).** The app is signed with Developer ID and notarized by Apple. It targets macOS 14 or later on Apple Silicon. Runtime testing on macOS 14, spoken VoiceOver checks, and broader yt-dlp option testing are still in progress.
 
 ## What you can do
 
 - Save video, audio, or both from one download. Choose a resolution cap, original audio, or 320 kbps MP3.
 - Keep the full recording, split it into chapters, or save both. FetchCove can create matching SRT files with chapter-relative timestamps when captions are available.
-- Search the yt-dlp option catalog, arrange repeated arguments, and follow live command output in **All options**.
+- In **All options**, press Command-F in Browse options to search the catalog. See how many times each option appears in your command and add it again as needed.
 
 ## Install and use
 

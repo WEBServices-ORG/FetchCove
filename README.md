@@ -7,14 +7,14 @@
 <p align="center">Save video, audio, chapters, and subtitles in a native Mac app powered by yt-dlp.</p>
 
 <p align="center">
-  <strong><a href="https://github.com/WEBServices-ORG/FetchCove/releases/download/v0.9.912-rc.3/FetchCove-v0.9.912-rc.3-arm64.dmg">Download for Apple Silicon (DMG)</a></strong>
+  <strong><a href="https://github.com/WEBServices-ORG/FetchCove/releases/download/v1.0.0/FetchCove-v1.0.0-arm64.dmg">Download for Apple Silicon (DMG)</a></strong>
   &nbsp;·&nbsp;
-  <a href="https://github.com/WEBServices-ORG/FetchCove/releases/tag/v0.9.912-rc.3">Release notes</a>
+  <a href="https://github.com/WEBServices-ORG/FetchCove/releases/tag/v1.0.0">Release notes</a>
   &nbsp;·&nbsp;
   <a href="https://webservices-org.github.io/FetchCove/">Website</a>
 </p>
 
-**Release candidate v0.9.912 RC 3 (build 20).** The app is signed with Developer ID and notarized by Apple. It targets macOS 14 or later on Apple Silicon. Runtime testing on macOS 14, spoken VoiceOver checks, and broader yt-dlp option testing are still in progress.
+**FetchCove 1.0.0 (build 23)** is the first stable release for Apple Silicon Macs. Download the DMG above or the [ZIP](https://github.com/WEBServices-ORG/FetchCove/releases/download/v1.0.0/FetchCove-v1.0.0-arm64.zip). Both contain the same Developer ID signed, Apple-notarized app. The deployment target is macOS 14 or later.
 
 ## What you can do
 

@@ -7,14 +7,16 @@
 <p align="center">Save video, audio, chapters, and subtitles in a native Mac app powered by yt-dlp.</p>
 
 <p align="center">
-  <strong><a href="https://github.com/WEBServices-ORG/FetchCove/releases/download/v1.0.0/FetchCove-v1.0.0-arm64.dmg">Download for Apple Silicon (DMG)</a></strong>
+  <strong><a href="https://github.com/WEBServices-ORG/FetchCove/releases/download/v1.0.1/FetchCove-v1.0.1-arm64.dmg">Download for Apple Silicon (DMG)</a></strong>
   &nbsp;·&nbsp;
-  <a href="https://github.com/WEBServices-ORG/FetchCove/releases/tag/v1.0.0">Release notes</a>
+  <a href="https://github.com/WEBServices-ORG/FetchCove/releases/tag/v1.0.1">Release notes</a>
   &nbsp;·&nbsp;
   <a href="https://webservices-org.github.io/FetchCove/">Website</a>
 </p>
 
-**FetchCove 1.0.0 (build 23)** is the first stable release for Apple Silicon Macs. Download the DMG above or the [ZIP](https://github.com/WEBServices-ORG/FetchCove/releases/download/v1.0.0/FetchCove-v1.0.0-arm64.zip). Both contain the same Developer ID signed, Apple-notarized app. The deployment target is macOS 14 or later.
+**FetchCove 1.0.1 (build 24)** adds signed in-app updates for Apple Silicon Macs. Download the DMG above or the [ZIP](https://github.com/WEBServices-ORG/FetchCove/releases/download/v1.0.1/FetchCove-v1.0.1-arm64.zip). Both contain the same Developer ID signed, Apple-notarized app. The deployment target is macOS 14 or later.
+
+**Upgrading from 1.0.0 or earlier?** Install this release manually once. For future updates, choose **FetchCove → Check for FetchCove Updates…**. Automatic checks are on by default. You can turn them off in **Tools & Updates**. FetchCove asks before installing. The yt-dlp updater remains separate.
 
 ## What you can do
 
